@@ -1,0 +1,1 @@
+Read source and destination paths from stdin, run rsync in deterministic order, and print compact JSON results.
